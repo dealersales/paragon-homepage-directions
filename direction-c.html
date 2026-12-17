@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Paragon — direction C</title>
+<style>
+  :root{ --navy:#0F5581; --night:#082B42; --orange:#EF7F1A; --sand:#F3EEE7; --ink:#12191F; --grey:#6A7883; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:"Helvetica Neue",Arial,sans-serif; width:1440px; color:var(--ink); background:#fff;}
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:1240px; margin:0 auto; padding:0 44px;}
+  .top{background:var(--night); color:#fff;}
+  .top .bar{display:flex; align-items:center; height:96px; gap:34px;}
+  .top img{height:38px;}
+  .top .right{margin-left:auto; display:flex; align-items:center; gap:28px; font-size:14.5px;}
+  .top .right .tel{letter-spacing:.02em; color:#A9C4D6;}
+  .btn{background:var(--orange); color:#fff; font-weight:700; padding:14px 26px; font-size:14.5px; letter-spacing:.01em;}
+  .hero{background:var(--night); color:#fff; padding:60px 0 0;}
+  .rule{height:6px; background:var(--orange); width:120px; margin-bottom:38px;}
+  h1{font-size:82px; line-height:.98; letter-spacing:-.035em; font-weight:800; max-width:1080px;}
+  h1 i{font-style:normal; color:var(--orange);}
+  .hero .foot{display:flex; justify-content:space-between; align-items:flex-end; gap:60px; margin-top:54px; padding-bottom:64px;}
+  .hero .lede{font-size:19px; line-height:1.6; color:#BCD2E0; max-width:540px;}
+  .proof{display:flex; gap:44px; text-align:right;}
+  .proof div b{display:block; font-size:32px; color:#fff;}
+  .proof div span{font-size:11.5px; letter-spacing:.16em; text-transform:uppercase; color:#8FB0C6;}
+  .strip{background:var(--sand); border-bottom:1px solid #E2DAD0;}
+  .strip .row{display:flex; justify-content:space-between; gap:20px; padding:22px 0; font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:#6E6155; font-weight:700;}
+  section{padding:88px 0;}
+  .two{display:grid; grid-template-columns:1.15fr .85fr; gap:80px; align-items:start;}
+  h2{font-size:44px; line-height:1.08; letter-spacing:-.025em; color:var(--navy); max-width:640px;}
+  .body p{font-size:16.5px; line-height:1.7; color:#41525F; margin-top:20px;}
+  .nums{display:grid; grid-template-columns:1fr 1fr; gap:34px 30px;}
+  .num{border-top:2px solid var(--navy); padding-top:14px;}
+  .num b{display:block; font-size:42px; letter-spacing:-.02em; color:var(--navy);}
+  .num span{font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--grey); font-weight:700;}
+  .work{background:#fff;}
+  .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin-top:44px;}
+  .card2 .ph{height:250px; background:linear-gradient(135deg,#0F5581,#082B42); position:relative; overflow:hidden;}
+  .card2 .ph svg{position:absolute; inset:0; margin:auto; opacity:.35;}
+  .card2 h3{font-size:20px; margin:18px 0 8px; color:var(--navy);}
+  .card2 p{font-size:14px; color:var(--grey); line-height:1.6;}
+  .card2 .tagline{font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--orange); font-weight:700;}
+  .cta{background:var(--orange); color:#fff; padding:70px 0;}
+  .cta .row{display:flex; justify-content:space-between; align-items:center; gap:40px;}
+  .cta h2{color:#fff; font-size:46px; max-width:720px;}
+  .cta .btn{background:#fff; color:var(--orange); padding:18px 34px; font-size:16px;}
+  footer{background:var(--night); color:#8FA9BA; padding:44px 0 38px; font-size:13px;}
+  footer .frow{display:flex; justify-content:space-between; gap:40px;}
+  footer .big{font-size:15px; color:#D5E4EE;}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <div class="bar">
+      <img src="assets/logo-light.png" alt="Paragon">
+      <div class="right">
+        <span class="tel">01325 333141</span>
+        <a>Processes</a><a>Industries</a><a>Quality</a><a>About</a>
+        <a class="btn">Get a quote</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h1>We make the parts<br>other people only <i>draw.</i></h1>
+    <div class="foot">
+      <p class="lede">Fourteen processes, ten industries and twenty years of turning CAD files into
+      parts that fly, get implanted and go to sea. All of it from one building in County Durham.</p>
+      <div class="proof">
+        <div><b>20+</b><span>Years</span></div>
+        <div><b>14</b><span>Processes</span></div>
+        <div><b>ISO</b><span>9001</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="row">
+      <span>Aerospace</span><span>Automotive</span><span>Medical</span><span>Energy</span><span>Marine</span>
+      <span>Defence</span><span>Industrial</span><span>Architecture</span>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <h2>A prototype shop that behaves like a manufacturer</h2>
+        <div class="body">
+          <p>Most rapid prototyping suppliers are brokers with a nice website. We are the opposite: a plant
+          with the machines on site, engineers on the floor and the quality system to prove what came out
+          of it.</p>
+          <p>That is why the parts we make end up in aircraft interiors, surgical instruments and subsea
+          equipment, and why the same team can take a part from one-off to a few thousand without it
+          changing supplier halfway through.</p>
+        </div>
+      </div>
+      <div class="nums">
+        <div class="num"><b>14</b><span>Processes in house</span></div>
+        <div class="num"><b>10</b><span>Industries served</span></div>
+        <div class="num"><b>1</b><span>Site, one team</span></div>
+        <div class="num"><b>24h</b><span>Typical quote turnaround</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work" style="padding-top:0">
+  <div class="wrap">
+    <h2>What comes out of the building</h2>
+    <div class="cards">
+      <div class="card2">
+        <div class="ph"><svg width="180" height="180" viewBox="0 0 100 100" fill="none" stroke="#EF7F1A" stroke-width="1.4"><path d="M20 70 L50 20 L80 70 Z"/><path d="M32 60 L50 32 L68 60"/><circle cx="50" cy="52" r="6"/></svg></div>
+        <span class="tagline">Aerospace</span>
+        <h3>Brackets that fly</h3>
+        <p>MJF and machined assemblies for interior fit-out, with the material certificates and inspection
+        reports that go with them.</p>
+      </div>
+      <div class="card2">
+        <div class="ph"><svg width="180" height="180" viewBox="0 0 100 100" fill="none" stroke="#EF7F1A" stroke-width="1.4"><rect x="24" y="24" width="52" height="52" rx="8"/><circle cx="50" cy="50" r="14"/><path d="M50 36 V64 M36 50 H64"/></svg></div>
+        <span class="tagline">Medical</span>
+        <h3>Housings and handles</h3>
+        <p>Small batches in engineering plastics and cast urethane, finished to a surface a clinician will
+        accept.</p>
+      </div>
+      <div class="card2">
+        <div class="ph"><svg width="180" height="180" viewBox="0 0 100 100" fill="none" stroke="#EF7F1A" stroke-width="1.4"><path d="M18 62 Q50 26 82 62"/><path d="M18 74 Q50 38 82 74"/><path d="M30 62 V74 M70 62 V74"/></svg></div>
+        <span class="tagline">Automotive</span>
+        <h3>Ducts and trim</h3>
+        <p>SLS ducts and RIM tooling for motorsport and low-volume vehicle builders, turned round in days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="wrap">
+    <div class="row">
+      <h2>Send a file today. Have a price tomorrow.</h2>
+      <a class="btn">Start a quote</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="frow">
+      <div>
+        <div class="big">Paragon Rapid Technologies Ltd</div>
+        <div>Company no. 04858233 · DL2 1NA · 01325 333141</div>
+      </div>
+      <div>ISO 9001<br>Part of the Global Precision group of companies</div>
+      <div>sales@paragon-rt.com<br>LinkedIn · Instagram · YouTube</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

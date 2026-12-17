@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Paragon — direction A</title>
+<style>
+  :root{ --navy:#0F5581; --navy-d:#0A3B5B; --orange:#EF7F1A; --ink:#121A20; --grey:#5D6B76; --line:#DDE3E8; --paper:#F6F8FA; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:"Helvetica Neue",Arial,sans-serif; color:var(--ink); background:#fff; width:1440px;}
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:1220px; margin:0 auto; padding:0 40px;}
+  header{background:var(--navy); color:#fff;}
+  nav{display:flex; align-items:center; gap:38px; height:92px;}
+  nav img{height:34px;}
+  nav .links{display:flex; gap:30px; font-size:15px; font-weight:500; opacity:.92; margin-left:auto;}
+  .btn{display:inline-block; background:var(--orange); color:#fff; font-weight:700; padding:13px 24px; border-radius:3px; font-size:15px;}
+  .btn.ghost{background:transparent; border:1.5px solid rgba(255,255,255,.5);}
+  .hero{background:linear-gradient(115deg,#0F5581 0%,#0A3B5B 62%,#082B42 100%); color:#fff; position:relative; overflow:hidden;}
+  .hero .grid{display:grid; grid-template-columns:1.05fr .95fr; gap:64px; padding:78px 0 84px; align-items:center; position:relative; z-index:2;}
+  .eyebrow{font-size:12.5px; letter-spacing:.16em; text-transform:uppercase; color:#9DC2DA; font-weight:700; margin-bottom:20px;}
+  h1{font-size:56px; line-height:1.06; letter-spacing:-.02em; font-weight:800;}
+  h1 em{font-style:normal; color:var(--orange);}
+  .lede{margin-top:24px; font-size:19px; line-height:1.55; color:#D3E2EC; max-width:560px;}
+  .ctas{margin-top:36px; display:flex; gap:14px; align-items:center;}
+  .trust{margin-top:44px; display:flex; gap:34px; align-items:center; opacity:.85;}
+  .trust .dot{opacity:.4;}
+  .trust span{font-size:12.5px; letter-spacing:.04em; color:#BCD3E1;}
+  .art{position:absolute; right:-120px; top:-60px; width:720px; opacity:.2; pointer-events:none;}
+  /* quote card */
+  .card{background:#fff; color:var(--ink); border-radius:6px; padding:26px 26px 22px; box-shadow:0 24px 60px rgba(3,20,32,.35);}
+  .card h3{font-size:19px; margin-bottom:4px;}
+  .card p.sub{font-size:13.5px; color:var(--grey); margin-bottom:16px;}
+  .drop{border:1.5px dashed #B9C7D2; border-radius:4px; padding:22px; text-align:center; background:var(--paper); margin-bottom:14px;}
+  .drop strong{display:block; font-size:14.5px; color:var(--navy);}
+  .drop span{font-size:12.5px; color:var(--grey);}
+  .row2{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px;}
+  .field{border:1px solid var(--line); border-radius:3px; padding:11px 12px; font-size:13.5px; color:#43525D; display:flex; justify-content:space-between; align-items:center; background:#fff;}
+  .field b{font-weight:600; color:var(--ink);}
+  .card .btn{display:block; text-align:center; width:100%; padding:14px;}
+  .card .fine{font-size:11.5px; color:#8296A4; margin-top:10px; text-align:center;}
+  /* process strip */
+  section{padding:76px 0;}
+  .sec-head{display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:38px;}
+  h2{font-size:36px; letter-spacing:-.015em; line-height:1.15;}
+  .sec-head p{color:var(--grey); font-size:15.5px; max-width:430px; line-height:1.55;}
+  .procs{display:grid; grid-template-columns:repeat(6,1fr); gap:16px;}
+  .proc{border:1px solid var(--line); border-top:3px solid var(--navy); border-radius:3px; padding:22px 18px 26px; background:#fff;}
+  .proc h4{font-size:16.5px; margin-bottom:8px;}
+  .proc p{font-size:13px; color:var(--grey); line-height:1.5;}
+  .proc:nth-child(3) ,.proc:nth-child(4){border-top-color:var(--orange);}
+  .stats{background:var(--paper); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .stats .row{display:grid; grid-template-columns:repeat(4,1fr); gap:30px; padding:44px 0;}
+  .stat b{display:block; font-size:40px; color:var(--navy); letter-spacing:-.02em;}
+  .stat span{font-size:13.5px; color:var(--grey); text-transform:uppercase; letter-spacing:.1em; font-weight:600;}
+  .inds{display:grid; grid-template-columns:repeat(5,1fr); gap:18px;}
+  .ind{border:1px solid var(--line); border-radius:4px; padding:22px 16px; text-align:center;}
+  .ind img{height:44px; opacity:.85; margin-bottom:12px;}
+  .ind span{font-size:13.5px; font-weight:600; color:var(--navy);}
+  .band{background:var(--navy); color:#fff; padding:64px 0;}
+  .band .grid2{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;}
+  .band h2{color:#fff;}
+  .band p{color:#C6D9E6; font-size:16px; line-height:1.6; margin-top:14px;}
+  .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin-top:30px;}
+  .step{border-left:2px solid var(--orange); padding-left:16px;}
+  .step b{display:block; font-size:12px; letter-spacing:.14em; color:var(--orange); margin-bottom:6px;}
+  .step p{font-size:14px; color:#CFDFEA; margin:0;}
+  footer{background:#07263A; color:#8FA9BA; font-size:12.5px; padding:34px 0;}
+  footer .frow{display:flex; justify-content:space-between; gap:30px;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <img src="assets/logo-light.png" alt="Paragon">
+      <div class="links">
+        <a>Capabilities</a><a>Industries</a><a>Materials</a><a>Quality</a><a>About</a><a>Contact</a>
+      </div>
+      <a class="btn">Get a quote</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <svg class="art" viewBox="0 0 600 600" fill="none" stroke="#8FC0DE" stroke-width="1.1">
+    <g>
+      <path d="M300 40 L520 165 L520 415 L300 540 L80 415 L80 165 Z"/>
+      <path d="M300 90 L475 190 L475 390 L300 490 L125 390 L125 190 Z"/>
+      <path d="M300 140 L430 215 L430 365 L300 440 L170 365 L170 215 Z"/>
+      <path d="M300 190 L385 240 L385 340 L300 390 L215 340 L215 240 Z"/>
+      <path d="M80 165 L300 290 L520 165 M80 415 L300 290 L520 415 M300 40 L300 290 L300 540"/>
+      <path d="M125 190 L300 290 L475 190 M125 390 L300 290 L475 390"/>
+      <circle cx="300" cy="290" r="26"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="eyebrow">ISO 9001 &nbsp;·&nbsp; Newton Aycliffe, County Durham</div>
+        <h1>Prototypes by Friday.<br>Production parts <em>without tooling.</em></h1>
+        <p class="lede">SLA, SLS, MJF, DLS, CNC and vacuum casting under one roof, quoted by an engineer and
+        made in the UK. Send the file and we will tell you what it costs, what it weighs and when it lands.</p>
+        <div class="ctas">
+          <a class="btn">Upload a file for a price</a>
+          <a class="btn ghost">See the 14 processes</a>
+        </div>
+        <div class="trust">
+          <span>Make UK member</span><span class="dot">&middot;</span>
+          <span>North East Chamber of Commerce</span><span class="dot">&middot;</span>
+          <span>Part of the Global Precision group</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Start with a file</h3>
+        <p class="sub">Step, STL or IGES. A price back within one working day.</p>
+        <div class="drop"><strong>Drop your CAD file here</strong><span>or browse — up to 100 MB</span></div>
+        <div class="row2">
+          <div class="field">Process <b>MJF ▾</b></div>
+          <div class="field">Quantity <b>1 ▾</b></div>
+        </div>
+        <div class="field" style="margin-bottom:14px;">Needed by <b>Choose a date ▾</b></div>
+        <a class="btn">Get my price</a>
+        <div class="fine">No account needed · NDA on request · An engineer reads every file</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="row">
+      <div class="stat"><b>14</b><span>Processes in house</span></div>
+      <div class="stat"><b>20+</b><span>Years of it</span></div>
+      <div class="stat"><b>10</b><span>Industries served</span></div>
+      <div class="stat"><b>1</b><span>Site, in the North East</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Pick the process, not the supplier</h2>
+      <p>One team quoting across additive, subtractive and cast processes, so the answer is the right
+      process rather than the one we happen to run.</p>
+    </div>
+    <div class="procs">
+      <div class="proc"><h4>SLA</h4><p>Fine detail, smooth finish, clear and rigid parts.</p></div>
+      <div class="proc"><h4>SLS</h4><p>Tough nylon parts, no tooling, complex geometry.</p></div>
+      <div class="proc"><h4>MJF</h4><p>Repeatable production batches in PA12.</p></div>
+      <div class="proc"><h4>DLS</h4><p>Rubber-like parts, gaskets and grips.</p></div>
+      <div class="proc"><h4>CNC</h4><p>Metal and plastic, tight tolerance, small runs.</p></div>
+      <div class="proc"><h4>Casting</h4><p>Vacuum, PU and RIM tooling for short runs.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Who we do it for</h2>
+      <p>Ten sectors, each with its own paperwork. Aerospace and defence work comes with the traceability
+      to match.</p>
+    </div>
+    <div class="inds">
+      <div class="ind"><img src="assets/aerospace.png"><span>Aerospace</span></div>
+      <div class="ind"><img src="assets/automotive.png"><span>Automotive</span></div>
+      <div class="ind"><img src="assets/medical.png"><span>Medical</span></div>
+      <div class="ind"><img src="assets/energy.png"><span>Energy</span></div>
+      <div class="ind"><img src="assets/marine.png"><span>Marine</span></div>
+      <div class="ind"><img src="assets/industrial.png"><span>Industrial</span></div>
+      <div class="ind"><img src="assets/security.png"><span>Defence</span></div>
+      <div class="ind"><img src="assets/consumer.png"><span>Consumer</span></div>
+      <div class="ind"><img src="assets/architecture.png"><span>Architecture</span></div>
+      <div class="ind"><img src="assets/entertainment.png"><span>Entertainment</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <div class="grid2">
+      <div>
+        <h2>Your file, read by an engineer</h2>
+        <p>Not a portal that spits out a number and hopes. Every quote is looked at by someone who can tell
+        you the wall thickness will not hold before you spend the money finding out.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><b>01</b><p>Upload the file and say when you need it.</p></div>
+        <div class="step"><b>02</b><p>An engineer checks it and quotes inside a day.</p></div>
+        <div class="step"><b>03</b><p>Parts made in the North East, shipped with the paperwork.</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="frow">
+      <span>Paragon Rapid Technologies Ltd · Company no. 04858233 · DL2 1NA · 01325 333141</span>
+      <span>ISO 9001 · Part of the Global Precision group of companies</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
